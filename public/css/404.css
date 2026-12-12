@@ -1,0 +1,242 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+body {
+   font-family: 'Roboto', serif;
+   background-color: #ffffff;
+   color: #333333;
+   overflow-x: hidden;
+}
+
+.topbar {
+   position: fixed;
+   top: 0;
+   width: 100%;
+   height: 3rem;
+   border-bottom: 2px solid #d0d0d0;
+   background-color: #ffffff;
+   display: flex;
+   align-items: center;
+   padding: 0 2rem;
+   z-index: 100;
+}
+
+.logo-topleft {
+   width: 8rem;
+   height: 2rem;
+}
+
+.error-container {
+   margin-top: 3rem;
+   padding: 4rem 9rem;
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   gap: 3rem;
+   min-height: 85vh;
+   background: linear-gradient(135deg, #ffffff 0%, #f9f9f9 100%);
+}
+
+.error-content {
+   flex: 1;
+   max-width: 600px;
+   display: flex;
+   flex-direction: column;
+   align-items: flex-start;
+   gap: 2rem;
+}
+
+.error-code {
+   font-family: 'Roboto';
+   font-size: 10rem;
+   font-weight: 900;
+   color: #ff1493;
+   line-height: 1;
+   text-shadow: 0 4px 12px rgba(255, 20, 147, 0.15);
+}
+
+.error-title {
+   font-family: 'Roboto';
+   font-size: 2.5rem;
+   font-weight: 700;
+   color: #333333;
+   margin-top: -1rem;
+}
+
+.error-description {
+   font-family: 'Inter';
+   font-size: 1.1rem;
+   color: #666666;
+   line-height: 1.6;
+   max-width: 500px;
+}
+
+.error-buttons {
+   display: flex;
+   gap: 1rem;
+   flex-wrap: wrap;
+   margin-top: 1rem;
+}
+
+.btn {
+   font-family: 'Inter';
+   font-weight: 600;
+   font-size: 1rem;
+   padding: 0.9rem 2rem;
+   border-radius: 10px;
+   text-decoration: none;
+   transition: all 0.3s ease;
+   display: inline-block;
+   border: none;
+   cursor: pointer;
+   text-align: center;
+}
+
+.btn-primary {
+   background-color: #ff1493;
+   color: #ffffff;
+   box-shadow: 0 4px 12px rgba(255, 20, 147, 0.2);
+}
+
+.btn-primary:hover {
+   background-color: #ff1493;
+   box-shadow: 0 6px 16px rgba(255, 20, 147, 0.3);
+   transform: translateY(-2px);
+}
+
+.btn-secondary {
+   background-color: #f9f9f9;
+   color: #ff1493;
+   border: 2px solid #ff1493;
+}
+
+.btn-secondary:hover {
+   background-color: #ff1493;
+   color: #ffffff;
+   transform: translateY(-2px);
+}
+
+.error-visual {
+   flex: 1;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.floating-card {
+   width: 100%;
+   max-width: 350px;
+   background-color: #ffffff;
+   border: 2px solid #d0d0d0;
+   border-radius: 15px;
+   padding: 3rem 2rem;
+   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+   animation: float 3s ease-in-out infinite;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   gap: 2rem;
+}
+
+.card-dot {
+   width: 1rem;
+   height: 1rem;
+   background-color: #ff1493;
+   border-radius: 50%;
+   display: inline-block;
+}
+
+.floating-card > :nth-child(1) {
+   animation: pulse-dot 1s ease-in-out infinite;
+}
+
+.floating-card > :nth-child(2) {
+   animation: pulse-dot 1s ease-in-out infinite 0.2s;
+}
+
+.floating-card > :nth-child(3) {
+   animation: pulse-dot 1s ease-in-out infinite 0.4s;
+}
+
+.card-sad-face {
+   font-family: 'Roboto';
+   font-size: 4rem;
+   color: #ff1493;
+   font-weight: 900;
+   animation: bounce 2s ease-in-out infinite;
+}
+
+@keyframes float {
+   0%, 100% {
+      transform: translateY(0px);
+   }
+   50% {
+      transform: translateY(-10px);
+   }
+}
+
+@keyframes pulse-dot {
+   0%, 100% {
+      transform: scale(1);
+      opacity: 1;
+   }
+   50% {
+      transform: scale(1.2);
+      opacity: 0.8;
+   }
+}
+
+@keyframes bounce {
+   0%, 100% {
+      transform: translateY(0px);
+   }
+   50% {
+      transform: translateY(-15px);
+   }
+}
+
+.footer {
+   padding: 2rem;
+   background-color: #ffffff;
+   border-top: 2px solid #d0d0d0;
+   text-align: center;
+   font-family: 'Inter';
+   color: #ccc;
+   font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+   .error-container {
+      flex-direction: column;
+      min-height: auto;
+      padding: 2rem 1rem;
+   }
+
+   .error-code {
+      font-size: 5rem;
+   }
+
+   .error-title {
+      font-size: 1.8rem;
+   }
+
+   .error-description {
+      font-size: 1rem;
+   }
+
+   .error-buttons {
+      flex-direction: column;
+      width: 100%;
+   }
+
+   .btn {
+      width: 100%;
+   }
+
+   .topbar {
+      padding: 1rem;
+   }
+}

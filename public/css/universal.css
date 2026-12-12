@@ -1,0 +1,241 @@
+.success {
+    font-family: 'Inter';
+    width: 390px;
+    padding: 12px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 2px solid #d0d0d0;
+    box-shadow: 0px 0px 5px -3px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+    position: absolute;
+    top: 92%;
+    left: 40%;
+    transition: 0.5s;
+  }
+  
+  .success__icon {
+    width: 20px;
+    height: 20px;
+    transform: translateY(-2px);
+    margin-right: 8px;
+    z-index: 100;
+    display: inline-flex;
+
+  }
+  
+  .success__icon path {
+    fill: #84D65A;
+  }
+  
+  .success__title {
+    font-weight: 500;
+    font-size: 14px;
+    color: #ff1493;
+    z-index: 100;
+    margin-left: 1%;
+  }
+  
+  .success__close {
+    width: 5%;
+    height: 5%;
+    cursor: pointer;
+    margin-left: auto;
+    z-index: 100;
+  }
+  
+  .success__close path {
+    fill: #ff1493;
+  }
+
+
+
+  .error {
+    font-family: 'Inter';
+    width: 390px;
+    padding: 12px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 2px solid #ff1493;
+    box-shadow: 0px 0px 5px -3px rgba(255, 20, 147, 0.2);
+    z-index: 100;
+    position: absolute;
+    top: 92%;
+    left: 40%;
+    transition: 0.5s;
+  }
+  
+  .error__icon {
+    width: 20px;
+    height: 20px;
+    transform: translateY(-2px);
+    margin-right: 8px;
+    z-index: 100;
+    display: inline-flex;
+
+  }
+  
+  .error__icon path {
+    fill: #ff1493;
+  }
+  
+  .error__title {
+    font-weight: 500;
+    font-size: 14px;
+    color: #ff1493;
+    z-index: 100;
+    margin-left: 1%;
+  }
+  
+  .error__close {
+    width: 5%;
+    height: 5%;
+    cursor: pointer;
+    margin-left: auto;
+    z-index: 100;
+  }
+  
+  .error__close path {
+    fill: #ff1493;
+  }
+
+
+
+
+  .newly-added {
+    animation: flyin 1s ease forwards;
+    opacity: 0;
+    transform: scale(1.8);
+    filter: blur(4px);
+  }
+  
+  .removing {
+    animation: flyout 1s ease backwards;
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0px);
+  }
+  
+  @keyframes flyin {
+     to { 
+       filter: blur(0);
+       transform: scale(1);
+       opacity: 1;
+     }
+  }
+
+  @keyframes flyout {
+    to { 
+      filter: blur(1);
+      transform: scale(0) translateX(-100px);
+      opacity: 0;
+    }
+ }
+
+
+
+ .main-navbar {
+    position: absolute;
+    display: flex;;
+    z-index: 2;
+    width: 100%;
+    height: 5%;
+    background-color: #ffffff;
+    border-bottom: 2px solid #d0d0d0;
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+ }
+
+ .main-navbar .user {
+    position: absolute;
+    width: 8%;
+    height: 90%;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    margin-left: 91%;
+    margin-top: 0.07%;
+    border: 2px solid #d0d0d0;
+ }
+
+ .main-navbar .user .pfp{
+    position: absolute;
+    width: 2vw;
+    height: 2vw;
+    border-radius: 100rem;
+    border: 2px solid #d0d0d0;
+ }
+
+ .main-navbar .user .user-info .display {
+    font-family: 'Inter';
+    color: #ff1493;
+    font-weight: 500;
+    margin-left: 29%;
+    margin-top: 6%;
+    font-size: 0.95vw;
+ }
+
+ .main-navbar .friends-open {
+    width: 2.1vw;
+    height: 2.1vw;
+    margin-left: 88%;
+    position: absolute;
+    top: 5%;
+    background-color: #ffffff;
+    border-radius: 100rem;
+    border: 2px solid #d0d0d0;
+    display: flex;
+    justify-content: center;
+
+    cursor: pointer;
+ }
+
+ .main-navbar .friends-open svg {
+    width: 69%;
+    stroke: #ff1493;
+    fill: #ff1493;
+ }
+ 
+ .main-navbar .chats {
+    width: 2.1vw;
+    height: 2.1vw;
+    margin-left: 0%;
+    position: absolute;
+    margin-top: -0.2%;
+    background-color: #ffffff;
+    border-radius: 100rem;
+    border: 2px solid #d0d0d0;
+    display: flex;
+    justify-content: center;
+ }
+
+  .main-navbar .chats path {
+      width: 340%;
+      fill: #ff1493;
+  }
+
+  .main-navbar .navbar-logo {
+    align-content: center;
+    margin-left: 1.5%;
+  }
+
+  .main-navbar .navbar-logo img {
+     padding-top: 5%;
+      width: 6rem;
+      height: 1.45rem;
+      align-content: center;
+      font-family: 'Roboto', serif;
+      font-weight: 900;
+      font-size: 170%;
+      color: #ff1493;
+      margin: 0;
+  }
+
+
+

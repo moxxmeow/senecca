@@ -1,0 +1,525 @@
+body {
+    margin: 0px;
+}
+
+.banner {
+    position: absolute;
+    width: 100%;
+    height: 35%;
+    top: 0%;
+    margin: 0px;
+    background-color: #f9f9f9;
+}
+
+.profile {
+    position: absolute;
+    width: 100%;
+    height: 65%;
+    top: 35%;
+    margin: 0px;
+    background-color: #ffffff;
+}
+
+.profile-picture {
+    position: absolute;
+    margin-left: 3%;
+    margin-top: 0.5%;
+    width: 16rem;
+    height: 16rem;
+    border-radius: 100%;
+}
+
+
+
+.profile-picture .online-indicator {
+     border-radius: 100%;
+    width: 2.5rem;
+    height: 2.5rem;
+    margin-left: 12rem;
+    margin-top: -2.9rem;
+    z-index: 2;
+    position: relative;
+}
+
+.offline {
+  background-color: #333333;
+}
+
+.online {
+  background-color: #8cc444;
+}
+
+.img {
+    height: 100%;
+    width: 100%;
+    border-radius: 100%;
+    box-shadow: 0 0 3px 0px rgba(0, 0, 0, 0.1);
+    border: 3px solid #ffffff;
+}
+
+.display-name {
+    position: absolute;
+    padding-top: 0.6em;
+    padding-left: 21rem;
+    color: #ff1493;
+    font-family: 'Inter';
+    font-size: 4.7rem;
+    font-weight: 600;
+}
+
+.username {
+    position: absolute;
+    padding-top: 3.1em;
+    padding-left: 21rem;
+    color: #ff1493;
+    font-family: 'Inter';
+    font-size: 2.3rem;
+    font-weight: 300;
+}
+
+.description {
+    position: absolute;
+    width: 25rem;
+    height: 13rem;
+    background-color: #f9f9f9;
+    top: 11rem;
+    left: 21rem;
+    border-radius: 12px;
+    border: 2px solid #d0d0d0;
+}
+
+.desc-text {
+    font-family: 'Roboto';
+    overflow-wrap: anywhere;
+    color: #333333;
+    padding: 1rem;
+    position: absolute;
+}
+
+.desc-input {
+   font-family: 'Roboto';
+    overflow-wrap: anywhere;
+    color: #ff1493;
+   background-color: #ffffff;
+    border: 2px solid #d0d0d0;
+    width: 92%;
+    height: 85%;
+    padding: 1rem;
+    font-family: 'Roboto';
+    font-size: 1rem;
+    border-radius: 8px;
+}
+
+
+
+
+.edit-btn {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: fit-content;
+    height: 2.7rem;
+    border: none;
+    padding: 0px 20px;
+    background-color: #ff1493;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(255, 20, 147, 0.2);
+    transition-duration: .3s;
+    font-family: 'Inter';
+  }
+  
+  .edit-svg {
+    width: 13px;
+    position: absolute;
+    right: 0;
+    margin-right: 0.9rem;
+    fill: white;
+    transition-duration: .3s;
+  }
+  
+  .edit-btn:hover {
+    background-color: #ff1493;
+    box-shadow: 0 6px 16px rgba(255, 20, 147, 0.3);
+  }
+  
+  .edit-btn:hover .edit-svgsvg {
+    right: 43%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    transition-duration: .3s;
+  }
+  
+  .edit-btn:active {
+    transform: translate(1px, 1px);
+    transition-duration: .3s;
+    box-shadow: 0 2px 8px rgba(255, 20, 147, 0.2);
+  }
+
+  .edit-btn-small {
+    top: 7.5rem;
+    margin-left: 18rem;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 2.5rem;
+    height: 2.5rem;
+    border: none;
+    padding: 0px 20px;
+    background-color: #ff1493;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(255, 20, 147, 0.2);
+    transition-duration: .3s;
+    font-family: 'Inter';
+  }
+
+  .edit-btn-small:hover {
+    background-color: #ff1493;
+    box-shadow: 0 6px 16px rgba(255, 20, 147, 0.3);
+  }
+
+  .edit-btn-small:active {
+    transform: translate(1px, 1px);
+    transition-duration: .3s;
+    box-shadow: 0 2px 8px rgba(255, 20, 147, 0.2);
+  }
+
+  .edit-btn-small:hover .edit-svgsvg {
+    right: 43%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    transition-duration: .3s;
+  }
+
+  .edit-btn-small-displayname {
+    top: 4.8rem;
+    margin-left: 18rem;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 2.5rem;
+    height: 2.5rem;
+    border: none;
+    padding: 0px 20px;
+    background-color: #ff1493;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(255, 20, 147, 0.2);
+    transition-duration: .3s;
+    font-family: 'Inter';
+  }
+
+  .edit-btn-small-displayname:hover {
+    background-color: #ff1493;
+    box-shadow: 0 6px 16px rgba(255, 20, 147, 0.3);
+  }
+
+  .edit-btn-small-display-name:active {
+    transform: translate(1px, 1px);
+    transition-duration: .3s;
+    box-shadow: 0 2px 8px rgba(255, 20, 147, 0.2);
+  }
+
+  .edit-btn-small-display-name .edit-svgsvg {
+    right: 43%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    transition-duration: .3s;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+  .input-container {
+    opacity: 1;
+    position: absolute;
+    font-family: 'Inter', serif;
+    top: 50%;
+    left: 50%;
+    width: 25%;
+    padding: 2%;
+    margin: 20px auto;
+    transform: translate(-50%, -55%);
+    background: #ffffff;
+    box-sizing: border-box;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    border: 2px solid #d0d0d0;
+  }
+  
+  .input-container p:first-child {
+    margin: 0 0 30px;
+    padding: 0;
+    color: #ff1493;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+  
+  .input-container .user-box {
+    position: relative;
+  }
+  
+  .input-container .user-box input {
+    width: 100%;
+    padding: 10px 0;
+    font-size: 16px;
+    font-family: 'Roboto';
+    color: #ff1493;
+    margin-bottom: 30px;
+    border: none;
+    border-bottom: 2px solid #ff1493;
+    outline: none;
+    background: transparent;
+  }
+  
+  .input-container .user-box label {
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 10px 0;
+    font-size: 16px;
+    color: #ff1493;
+    pointer-events: none;
+    transition: .5s;
+  }
+  
+  .input-container .user-box input:focus ~ label,
+  .input-container .user-box input:valid ~ label {
+    top: -20px;
+    left: 0;
+    color: #ff1493;
+    font-size: 12px;
+  }
+  
+  .input-container form a {
+    position: relative;
+    display: inline-block;
+    padding: 10px 20px;
+    font-weight: 500;
+    color: #ffffff;
+    font-size: 16px;
+    text-decoration: none;
+    text-transform: uppercase;
+    overflow: hidden;
+    transition: .5s;
+    margin-top: 5%;
+    letter-spacing: 3px;
+    margin-left: 10%;
+    background-color: #ff1493;
+    border-radius: 10px;
+  }
+
+  .input-container form p {
+    top: 47%;
+    position: absolute;
+    display: inline-block;
+    font-weight: 100;
+    color: #ff1493;
+    font-size: 16px;
+  }
+  
+  .input-container a:hover {
+    background: #ff1493;
+    color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(255, 20, 147, 0.3);
+  }
+  
+  .input-container a span {
+    position: absolute;
+    display: block;
+  }
+  
+  .input-container p:last-child {
+    color: #ccc;
+    font-size: 14px;
+  }
+  
+  .input-container a.a2 {
+    color: #ff1493;
+    text-decoration: none;
+  }
+  
+  .input-container a.a2:hover {
+    color: #ff1493;
+    border-radius: 10px;
+  }
+
+  .pfp-preview {
+    margin-top: -8.5rem;
+    margin-left: -18rem;
+    height: 10rem;
+    width: 10rem;
+    border-radius: 100%;
+    box-shadow: 0 0 3px 0px rgba(0, 0, 0, 0.1);
+    position: absolute;
+    border: 3px solid #ffffff;
+   }
+
+   .banner-preview {
+    margin-top: -6rem;
+    height: 8rem;
+    width: 25rem;
+    box-shadow: 0 0 3px 0px rgba(0, 0, 0, 0.1);
+   }
+
+  .fileupload-container {
+    height: 22rem;
+    width: 30rem;
+    top: 25%;
+    left: 35%;
+    position: absolute;
+    background-color: #ffffff;
+    justify-content: center;
+    padding-top: 10rem;
+    display: flex;
+    border-radius: 16px;
+    border: 2px solid #d0d0d0;
+  }
+
+  .fileupload-container .close {
+     width: 1.8rem;
+     height: 1.8rem;
+     position: absolute;
+     top: 2%;
+     left: 92%;
+     background-color: transparent;
+     border: 0px;
+     cursor: pointer;
+     font-family: 'Roboto';
+     font-weight: 500;
+     font-size: 170%;
+     color: #ff1493;
+  }
+
+  .pfp-text-mode {
+    position: absolute;
+    font-family: 'Inter';
+    width: 20rem;
+    height: 5rem;
+    font-size: 1.7rem;
+    color: #ff1493;
+    margin-top: -5.7rem;
+    margin-left: 10rem;
+    font-weight: 500;
+  }
+
+  .banner-text-mode {
+    position: absolute;
+    font-family: 'Inter';
+    width: 20rem;
+    height: 5rem;
+    font-size: 1.6rem;
+    color: #ff1493;
+    margin-top: -9rem;
+    margin-left: 10rem;
+    font-weight: 500;
+  }
+
+  .fileupload-container .upload {
+     margin-top: 18rem;
+     position: absolute;
+     width: 50%;
+     height: 7%;
+     border-radius: 10px;
+     background-color: #ff1493;
+     font-family: 'Inter';
+     color: #fff;
+     font-size: 100%;
+     border: none;
+     cursor: pointer;
+     font-weight: 600;
+  }
+
+  .fileupload-container .upload:hover {
+    transform: scaleX(1.03) scaleY(1.03);
+    box-shadow: 0 4px 12px rgba(255, 20, 147, 0.3);
+  }
+
+  .custum-file-upload {
+    height: 10rem;
+    width: 20rem;
+    display: flex;
+    flex-direction: column;
+    align-items: space-between;
+    position: absolute;
+    gap: 20px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed #d0d0d0;
+    background-color: #f9f9f9;
+    padding: 1.5rem;
+    margin-top: 3rem;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.05);
+  }
+  
+  .custum-file-upload .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .custum-file-upload .icon svg {
+    height: 80px;
+    fill: #ff1493;
+  }
+  
+  .custum-file-upload .text {
+    font-weight: 600;
+    font-family: 'Inter';
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333333;
+  }
+  
+  .custum-file-upload .text span {
+    font-weight: 400;
+    color: #ccc;
+  }
+
+  .custum-file-upload .text .filetypes {
+    display: flex;
+    font-weight: 300;
+    font-size: 0.95rem;
+    color: #ccc;
+  }
+  
+  .custum-file-upload input {
+    display: none;
+  }
+
+  .banner-image {
+    display: inline;
+    position: absolute;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+  }
